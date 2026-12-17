@@ -1,0 +1,2 @@
+*         @xerg-demo/platform
+/rds.tf   @xerg-demo/platform @xerg-demo/backend
